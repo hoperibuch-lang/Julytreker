@@ -1,0 +1,14 @@
+[Unit]
+Description=Fitness tracker Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=fitbot
+WorkingDirectory=/opt/fitness_bot
+ExecStart=/opt/fitness_bot/.venv/bin/python -m bot
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

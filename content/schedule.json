@@ -1,0 +1,12 @@
+{
+  "weeks": 12,
+  "days": [
+    {"workout": "glutes_legs", "title": "Ягодицы, ноги, живот", "duration": "30 минут"},
+    {"workout": "stretching", "title": "Мобильность и растяжка", "duration": "15 минут"},
+    {"workout": "back_arms", "title": "Спина, руки, плечи, пресс", "duration": "30 минут"},
+    {"workout": null, "title": "Отдых или прогулка"},
+    {"workout": "full_body", "title": "Всё тело и ягодицы", "duration": "30 минут"},
+    {"workout": "stretching", "title": "Растяжка или лёгкая активность", "duration": "15–20 минут"},
+    {"workout": null, "title": "Отдых"}
+  ]
+}
